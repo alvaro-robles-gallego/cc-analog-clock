@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//Users/dit/Documents/Arduino/test18_moat/docs/**)",
+      "Read(//Users/dit/Documents/Arduino/test18_moat/**)",
+      "Read(//Users/dit/Documents/Arduino/LVGL_Arduino/**)",
+      "Bash(awk:*)",
+      "Read(//Users/dit/Documents/PlatformIO/Projects/cc-moat-port 2025-09-27-21-06/src/**)",
+      "Read(//Users/dit/Documents/PlatformIO/Projects/cc-moat-port 2025-09-27-21-06/include/**)",
+      "Bash(pio run:*)",
+      "Read(//Users/dit/eez-projects/cc-analog-clock/src/ui/**)",
+      "Bash(tee:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
